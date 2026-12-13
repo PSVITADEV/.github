@@ -12,6 +12,6 @@ The PSVITADEV SDK consists of the following parts:
   - [pthread-embedded](https://github.com/PSVITADEV/pthread-embedded): Multithreading support
 - [psv-tools-noarch](https://github.com/PSVITADEV/psv-tools-noarch): Builds package for operating system independent scripts and toolchain files in PSVITADEV
 - [psv-libraries](https://github.com/PSVITADEV/psv-libraries): Builds the libraries for the Playstation Vita in PSVITADEV
-- [psv-docker](https://github.com/PSVITADEV/psv-docker): Builds the psvitadev/psvitadev container
+- [psvitadev](https://github.com/PSVITADEV/psvitadev): Builds the psvitadev/psvitadev container
 - [PSVITADEV.github.io](https://github.com/PSVITADEV/PSVITADEV.github.io): The PSVITADEV website, also contains the install script
 
